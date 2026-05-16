@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class SlipGaji {
     public static void main(String[] args) {
-        int gajiPokok;
+        double gajiPokok;
         double bonusLembur;
         double gajiLembur;
         double totalGaji;
